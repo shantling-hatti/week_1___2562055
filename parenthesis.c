@@ -7,27 +7,23 @@
 char stack[MAX];
 int top = -1;
 
-/* Push operation */
 void push(char ch)
 {
     top++;
     stack[top] = ch;
 }
 
-/* Pop operation */
 char pop()
 {
     return stack[top--];
 }
 
-/* Main function */
 void main()
 {
     char exp[MAX];
     int i, flag = 1;
     char ch;
 
-   // clrscr();
 
     printf("Enter the expression: ");
     scanf("%s", exp);
@@ -65,3 +61,4 @@ void main()
 
     getch();
 }
+
